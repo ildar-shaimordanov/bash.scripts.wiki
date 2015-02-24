@@ -1,5 +1,9 @@
 ## common.sh
 
+*Draft document*
+
+Script for trapping and processing errors and logging messages
+
 Usage
 
     $ cat demo.sh
